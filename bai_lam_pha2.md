@@ -5,7 +5,7 @@
 - **Lớp:** CNTT1
 - **Link repository:** https://github.com/tranbinhan07092008-cntt1/HN-K26-CNTT1_GDWeb_H01
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Cả 3
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://www.google.com/search?q=&sourceid=chrome&ie=UTF-8&amc=1&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBDjU4MDA5NjEzOWowajMxqAIAsAIB6gcKCAEQABgAIAAoAA&lns_mode=cvst&oq=&aep=42&cud=0&source=chrome.crn.rb&gsessionid=fsfXUxe7oN3IYKr26AP_eLzUBlGTmhvq4EjpTVSXgXOPC5RN9JYPDQ&lns_surface=42&mstk=AUtExfCScvFnRAbhkWkte52ZmwD7V-7jSpX2OMeBUUE36mrEexd0d1DFC8B03Aa9GMdKhwMP2EnvV_G2LDx4MY0vc9XuRYNEXj6ILvJ3LkpDbuzeDDmaqr1LXtbtL8hL6yXM-lux2CWX-QffOyTxtvxD6EuoY_hQMcifxVel5jyaYXJB9Uzp6eNQKpski-iM_gtP3m1gyzi4W3k8tiQkwnS-ZsS8H-ve_7vYrnA1AgcfZm2o-ljD_8PYYmoQSsOFaA1KmIDlSmNbAtmw7Q&csuir=1&mtid=aQc2a43iFNDq1e8PsPmPyAY&udm=50
   - [Dán link chia sẻ cuộc trò chuyện của bạn vào đây]
 
 ## 4.7. Responsive mobile-first
