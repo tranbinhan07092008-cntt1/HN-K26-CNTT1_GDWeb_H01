@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mây Trà - Trà sữa thủ công</title>
+  <a href="css/style.css"></a>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Mây Trà</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#thuc-don">Thực đơn</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-mon.html">Đặt món</a></li>
+        </ul>
+      </nav>
+      <a class="cart" href="dat-mon.html">Giỏ hàng<span class="cart-count">3</span></a>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <h1>Trà ngon pha mỗi ngày</h1>
+    <img class="banner" src="images/banner.jpg" alt="Ảnh giới thiệu Mây Trà" width="1200" height="400">
+
+    <section id="thuc-don">
+      <h2 class="section-title">Thực đơn</h2>
+      <div class="card-list">
+        <article class="card">
+          <img src="images/thuc-don-1.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Trà sữa trân châu</h3>
+          <div class="card-footer">
+            <span class="price">30.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/thuc-don-2.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Trà đào cam sả</h3>
+          <div class="card-footer">
+            <span class="price">35.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/thuc-don-3.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Sữa tươi đường đen</h3>
+          <div class="card-footer">
+            <span class="price">32.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/thuc-don-4.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Trà xanh macchiato</h3>
+          <div class="card-footer">
+            <span class="price">35.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/thuc-don-5.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Hồng trà sữa</h3>
+          <div class="card-footer">
+            <span class="price">28.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/thuc-don-6.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Trà vải hoa hồng</h3>
+          <div class="card-footer">
+            <span class="price">38.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/thuc-don-7.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Matcha đá xay</h3>
+          <div class="card-footer">
+            <span class="price">42.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/thuc-don-8.jpg" alt="anh-thuc-don" width="600" height="400">
+          <h3>Cacao kem mặn</h3>
+          <div class="card-footer">
+            <span class="price">40.000đ</span>
+            <a class="btn" href="dat-mon.html">Thêm</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bang-gia">
+      <h2 class="section-title">Bảng giá</h2>
+      <div>
+        <table>
+          <caption>Giá theo size</caption>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Món</th>
+              <th scope="col" colspan="2">Giá (đồng)</th>
+            </tr>
+            <tr>
+              <th scope="col">Size M</th>
+              <th scope="col">Sixe L</th>
+            </tr>
+          </thead>  
+          <tbody>
+            <tr>
+              <td>Trà sữa trân châu</td>
+              <td>30.000</td>
+              <td>38.000</td>
+            </tr>
+            <tr>
+              <td>Trà đào cam sả</td>
+              <td>35.000</td>
+              <td>42.000</td>
+            </tr>
+            <tr>
+              <td>Sữa tươi đường đen</td>
+              <td>32.000</td>
+              <td>40.000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">Thêm topping 5.000đ mỗi loại</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Bảng giá" và bảng -->
+    </section>
+  </main>
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container">
+      <p>Mây Trà – 7 Tạ Hiện, Hà Nội</p>
+      <p><a href="https://www.facebook.com/maytra.demo" target="_blank" rel="noopener">Facebook Mây Trà</a></p>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="newsletter">
+        <label for="">Nhận ưu đãi qua email</label>
+        <input type="email" id="email-tin" placeholder="email@vidu.com">
+        <button type="submit">Đăng ký</button>
+      </form>
+    </div>
+  </footer>
+</body>
+</html>

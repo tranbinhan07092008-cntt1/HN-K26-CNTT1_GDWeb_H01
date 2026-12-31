@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt món – Mây Trà</title>
+  <a href="css/style.css"></a>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Mây Trà</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#thuc-don">Thực đơn</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-mon.html">Đặt món</a></li>
+        </ul>
+      </nav>
+      <a class="cart" href="dat-mon.html">Giỏ hàng<span class="cart-count">3</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt món</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="order-form" method="post" action="xac-nhan.html">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="so-dien-thoau">Số điện thoại</label>
+        <input type="text" id="dien-thoai" name="dien_thoai">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-nhan">Ngày nhận</label>
+        <input type="date" id="ngay-nhan" name="ngay_nhan" required>
+      </p>
+      <p>
+        <label for="">Món</label>
+        <select id="mon" name="mon">
+          <option value="">-- Chọn --</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="">Số ly</label>
+        <input type="text" id="so-ly" name="so_ly">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_ly -->
+      </p>
+      <p>
+        Size:
+        <input type="radio" id="size-m" name="size" value="m" checked> <label for="size-m">M</label>
+        <input type="radio" id="size-l" name="size" value="m" checked> <label for="size-l">L</label>
+        <input type="radio" id="size-xl" name="size" value="m" checked> <label for="size-xl">XL</label>
+
+        <!-- HOAN_THIEN (Mục 4.3): radio L, XL -->
+      </p>
+      <p>
+        Topping:
+        <input type="checkbox" id="topping-tran-chau" name="topping" value="tran-chau"> <label for="topping-tran-chau">Trân châu</label>
+        <input type="checkbox" id="topping-thach" name="topping" value="thach"> <label for="topping-thach">Thạch</label>
+      </p>
+      <p>
+        <label for="">Ghi chú</label>
+        <textarea id="ghi-chu" name="ghi_chu" rows="4"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="100" cho textarea -->
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Mây Trà – 7 Tạ Hiện, Hà Nội</p>
+      <p><a href="https://www.facebook.com/maytra.demo" target="_blank" rel="noopener">Facebook Mây Trà</a></p>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="newsletter" method="post" action="dang-ki-tin.html" for="email-tin">
+        <label for="">Nhận ưu đãi qua email</label>
+        <input type="email" id="email-tin" placeholder="email@vidu.com">
+        <button type="submit">Đăng ký</button>
+      </form>
+    </div>
+  </footer>
+</body>
+</html>
