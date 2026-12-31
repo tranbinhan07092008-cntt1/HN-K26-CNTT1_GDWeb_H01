@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="902" viewBox="0 0 1280 902">
+<g id="Pha 1 – Đặt món – 1280">
+<rect id="Nền trang" x="0" y="0" width="1280" height="902" fill="#fefce8"/>
+<g id="body">
+<rect id="body – nền" x="0.00" y="0.00" width="1280.00" height="902.20" fill="#fefce8"/>
+<g id="header.site-header">
+<defs><filter id="bong6" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="rgb(0,0,0)" flood-opacity="0.08"/></filter></defs>
+<rect id="header.site-header – nền" x="0.00" y="0.00" width="1280.00" height="67.00" fill="#ffffff" filter="url(#bong6)"/>
+<rect id="header.site-header – viền trên" x="0.00" y="0.00" width="1280.00" height="4.00" fill="#a16207"/>
+<rect id="header.site-header – viền dưới" x="0.00" y="66.00" width="1280.00" height="1.00" fill="#fde68a"/>
+<g id="div.container.header-inner">
+<g id="a.logo">
+<text x="51.20" y="42.87" font-family="Arial" font-size="24" font-weight="bold" fill="#a16207">Mây Trà</text>
+</g>
+<g id="nav.main-nav">
+<g id="ul">
+<g id="li">
+<g id="a">
+<text x="516.34" y="39.77" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Thực đơn</text>
+</g>
+</g>
+<g id="li 2">
+<g id="a 2">
+<text x="610.47" y="39.77" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Bảng giá</text>
+</g>
+</g>
+<g id="li 3">
+<g id="a 3">
+<text x="697.64" y="39.77" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Đặt món</text>
+</g>
+</g>
+</g>
+</g>
+<g id="a.cart">
+<rect id="a.cart – nền" x="1134.36" y="16.50" width="93.94" height="37.00" rx="19.00" fill="none" stroke="#a16207" stroke-width="1"/>
+<text x="1148.86" y="39.77" font-family="Arial" font-size="16" font-weight="normal" fill="#a16207">Giỏ hàng</text>
+<g id="span.cart-count">
+<rect id="span.cart-count – nền" x="1215.80" y="9.00" width="20.00" height="18.00" rx="9.00" fill="#65a30d"/>
+<text x="1222.45" y="22.34" font-family="Arial" font-size="12" font-weight="normal" fill="#ffffff">3</text>
+</g>
+</g>
+</g>
+</g>
+<g id="main.container">
+<g id="h1">
+<text x="51.20" y="123.60" font-family="Arial" font-size="32" font-weight="bold" fill="#a16207">Đặt món</text>
+</g>
+<g id="form.order-form">
+<defs><filter id="bong48" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="rgb(0,0,0)" flood-opacity="0.08"/></filter></defs>
+<rect id="form.order-form – nền" x="51.20" y="157.88" width="760.00" height="529.33" rx="14.00" fill="#ffffff" filter="url(#bong48)"/>
+<g id="p">
+<g id="label">
+<text x="75.20" y="217.65" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Họ tên</text>
+</g>
+<g id="input#ho-ten">
+<rect id="input#ho-ten – nền" x="224.66" y="198.88" width="350.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+</g>
+</g>
+<g id="p 2">
+<g id="label 2">
+<text x="75.20" y="264.64" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Số điện thoại</text>
+</g>
+<g id="input#dien-thoai">
+<rect id="input#dien-thoai – nền" x="224.66" y="245.88" width="350.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="231.66" y="265.04" font-family="Arial" font-size="13.3333" fill="#757575">0912345678</text>
+</g>
+</g>
+<g id="p 3">
+<g id="label 3">
+<text x="75.20" y="312.80" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Ngày nhận</text>
+</g>
+<g id="input#ngay-nhan">
+<rect id="input#ngay-nhan – nền" x="224.66" y="292.88" width="138.33" height="31.33" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="231.66" y="313.21" font-family="Arial" font-size="13.3333" fill="#757575">mm/dd/yyyy</text>
+</g>
+</g>
+<g id="p 4">
+<g id="label 4">
+<text x="75.20" y="360.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Món</text>
+</g>
+<g id="select#mon">
+<rect id="select#mon – nền" x="224.16" y="341.70" width="160.00" height="30.00" fill="#efefef" stroke="#767676" stroke-width="1"/>
+<text x="231.66" y="361.37" font-family="Arial" font-size="13.3333" fill="#757575">-- Chọn --</text>
+<g id="option">
+</g>
+<g id="option 2">
+</g>
+<g id="option 3">
+</g>
+<g id="option 4">
+</g>
+</g>
+</g>
+<g id="p 5">
+<g id="label 5">
+<text x="75.20" y="407.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Số ly</text>
+</g>
+<g id="input#so-ly">
+<rect id="input#so-ly – nền" x="224.66" y="389.20" width="66.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="231.66" y="408.37" font-family="Arial" font-size="13.3333" fill="#757575">1</text>
+</g>
+</g>
+<g id="p 6">
+<text x="75.20" y="451.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Size:</text>
+<g id="input#size-m">
+<circle cx="126.72" cy="445.70" r="6.00" fill="#ffffff" stroke="#767676"/>
+<circle cx="126.72" cy="445.70" r="3.25" fill="#0b57d0"/>
+</g>
+<g id="label 6">
+<text x="140.67" y="451.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">M</text>
+</g>
+<g id="input#size-l">
+<circle cx="185.95" cy="445.70" r="6.00" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 7">
+<text x="199.91" y="451.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">L</text>
+</g>
+<g id="input#size-xl">
+<circle cx="240.77" cy="445.70" r="6.00" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 8">
+<text x="254.72" y="451.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">XL</text>
+</g>
+</g>
+<g id="p 7">
+<text x="75.20" y="491.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Topping:</text>
+<g id="input#topping-tran-chau">
+<rect x="144.64" y="479.70" width="12.00" height="12.00" rx="2" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 9">
+<text x="164.59" y="491.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Trân châu</text>
+</g>
+<g id="input#topping-thach">
+<rect x="261.00" y="479.70" width="12.00" height="12.00" rx="2" fill="#ffffff" stroke="#767676"/>
+</g>
+<g id="label 10">
+<text x="280.95" y="491.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Thạch</text>
+</g>
+</g>
+<g id="p 8">
+<g id="label 11">
+<text x="75.20" y="588.97" font-family="Arial" font-size="16" font-weight="normal" fill="#422006">Ghi chú</text>
+</g>
+<g id="textarea#ghi-chu">
+<rect id="textarea#ghi-chu – nền" x="224.16" y="515.70" width="351.00" height="73.00" fill="#ffffff" stroke="#767676" stroke-width="1"/>
+</g>
+</g>
+<g id="p 9">
+<g id="button">
+<rect id="button – nền" x="75.20" y="612.20" width="101.33" height="35.00" rx="17.50" fill="#a16207"/>
+<text x="99.20" y="634.35" font-family="Arial" font-size="13.3333" font-weight="bold" fill="#ffffff">Đặt món</text>
+</g>
+</g>
+</g>
+</g>
+<g id="footer.site-footer">
+<rect id="footer.site-footer – nền" x="0.00" y="719.20" width="1280.00" height="183.00" fill="#a16207"/>
+<g id="div.container">
+<g id="p 10">
+<text x="51.20" y="775.97" font-family="Arial" font-size="16" font-weight="normal" fill="#ffffff">Mây Trà – 7 Tạ Hiện, Hà Nội</text>
+</g>
+<g id="p 11">
+<g id="a 4">
+<text x="51.20" y="815.97" font-family="Arial" font-size="16" font-weight="normal" fill="#ffffff" text-decoration="underline">Facebook Mây Trà</text>
+</g>
+</g>
+<g id="form.newsletter">
+<g id="label 12">
+<text x="51.20" y="862.97" font-family="Arial" font-size="16" font-weight="normal" fill="#ffffff">Nhận ưu đãi qua email</text>
+</g>
+<g id="input#email-tin">
+<rect id="input#email-tin – nền" x="218.58" y="844.20" width="195.00" height="29.00" fill="#ffffff" stroke="#767676" stroke-width="2"/>
+<text x="225.58" y="863.37" font-family="Arial" font-size="13.3333" fill="#757575">email@vidu.com</text>
+</g>
+<g id="button 2">
+<rect id="button 2 – nền" x="420.03" y="849.20" width="62.91" height="19.00" fill="#efefef" stroke="#000000" stroke-width="2"/>
+<text x="427.03" y="863.35" font-family="Arial" font-size="13.3333" font-weight="normal" fill="#000000">Đăng ký</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g></svg>

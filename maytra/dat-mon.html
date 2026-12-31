@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt món – Mây Trà</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Mây Trà</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#thuc-don">Thực đơn</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-mon.html">Đặt món</a></li>
+        </ul>
+      </nav>
+      <a class="cart" href="dat-mon.html">Giỏ hàng<span class="cart-count">3</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt món</h1>
+    <form class="order-form" method="post" action="xac-nhan.html">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="dien-thoai">Số điện thoại</label>
+        <input type="tel" id="dien-thoai" name="dien_thoai" required>
+      </p>
+      <p>
+        <label for="ngay-nhan">Ngày nhận</label>
+        <input type="date" id="ngay-nhan" name="ngay_nhan" required>
+      </p>
+      <p>
+        <label for="mon">Món</label>
+        <select id="mon" name="mon" required>
+          <option value="">-- Chọn --</option>
+          <option value="tra-sua-tran-chau">Trà sữa trân châu</option>
+          <option value="tra-dao-cam-sa">Trà đào cam sả</option>
+          <option value="sua-tuoi-duong-den">Sữa tươi đường đen</option>
+        </select>
+      </p>
+      <p>
+        <label for="so-ly">Số ly</label>
+        <input type="number" id="so-ly" name="so_ly" min="1" max="20" value="1" required>
+      </p>
+      <p>
+        Size:
+        <input type="radio" id="size-m" name="size" value="m" checked> <label for="size-m">M</label>
+        <input type="radio" id="size-l" name="size" value="l"> <label for="size-l">L</label>
+        <input type="radio" id="size-xl" name="size" value="xl"> <label for="size-xl">XL</label>
+      </p>
+      <p>
+        Topping:
+        <input type="checkbox" id="topping-tran-chau" name="topping" value="tran-chau"> <label for="topping-tran-chau">Trân châu</label>
+        <input type="checkbox" id="topping-thach" name="topping" value="thach"> <label for="topping-thach">Thạch</label>
+      </p>
+      <p>
+        <label for="ghi-chu">Ghi chú</label>
+        <textarea id="ghi-chu" name="ghi_chu" rows="4" maxlength="100"></textarea>
+      </p>
+      <p>
+        <button type="submit">Đặt món</button>
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Mây Trà – 7 Tạ Hiện, Hà Nội</p>
+      <p><a href="https://facebook.com" target="_blank" rel="noopener">Facebook Mây Trà</a></p>
+      <form class="newsletter" method="post" action="dang-ki-tin.html">
+        <label for="email-tin">Nhận ưu đãi qua email</label>
+        <input type="email" id="email-tin" name="email_tin" placeholder="email@vidu.com" required>
+        <button type="submit">Đăng ký</button>
+      </form>
+    </div>
+  </footer>
+</body>
+</html>
